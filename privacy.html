@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="了解 AlistTV Apple TV 版如何处理个人媒体库、用户存储源和 iCloud 同步数据。">
+  <meta name="description" content="了解 AlistTV Apple TV 版如何处理个人媒体库、在线元数据、存储源和 iCloud 同步数据。">
   <title>AlistTV 隐私政策 / Privacy Policy</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -20,7 +20,7 @@
   <main class="shell">
     <article aria-labelledby="policy-title">
       <h1 id="policy-title">AlistTV 隐私政策</h1>
-      <p class="effective">生效日期 2026-12-09 · 发布者 AlistTV</p>
+      <p class="effective">生效日期 2026-12-10 · 发布者 AlistTV</p>
       <p class="intro">本政策适用于 AlistTV Apple TV 版和本支持网站。</p>
       <p><a href="#english" lang="en">Read in English</a></p>
 
@@ -34,7 +34,13 @@
       </section>
       <section>
         <h2>存储源与媒体信息</h2>
-        <p>应用向你配置的存储服务请求目录、媒体文件和随媒体保存的 NFO 文件与图片，并使用所需的连接信息或凭证。存储服务按其自身政策处理这些请求。如果你使用阿里云盘 Open 或 Dropbox 等云存储驱动的默认授权方式，驱动可能向第三方授权中转服务发送 OAuth 刷新令牌和建立连接所需的信息，以更新存储访问权限。App Store 版在设备上整理片库，不向开发者或在线元数据服务发送媒体文件名、媒体路径、搜索或观看记录，也不内置外部演示片库、广告或分析跟踪。</p>
+        <p>应用向你配置的存储服务请求目录、媒体文件和随媒体保存的 NFO 文件与图片，并使用所需的连接信息或凭证。存储服务按其自身政策处理这些请求。如果你使用阿里云盘 Open 或 Dropbox 等云存储驱动的默认授权方式，驱动可能向第三方授权中转服务发送 OAuth 刷新令牌和建立连接所需的信息，以更新存储访问权限。</p>
+      </section>
+      <section>
+        <h2>在线刮削</h2>
+        <p>App Store 1.0 版在设备上根据文件名、NFO 和图片整理媒体库。App Store 1.1 版同样默认使用「仅本地」。你可以在 Apple TV 的「设置 → 刮削设置」或手机配对页的「刮削服务」查看数据处理说明，选择服务并确认启用联网刮削。曾由测试版自动启用的联网设置需要重新确认。切换在线服务或更改第三方服务地址时也需要确认。</p>
+        <p>启用后，AlistTV 会向所选服务查询片名、海报、简介和剧集信息。默认服务 gx.alistgo.com 可收到已选媒体库内的文件名或相对路径、元数据查询、内容类型、语言、随机安装标识、客户端版本、平台和连接 IP 地址。服务可用片名等匹配信息或媒体标识向上游元数据服务查询。它使用加盐 IP 哈希、请求活动和设备记录提供元数据、限制滥用并统计服务使用情况。AlistTV 不会将这些数据用于广告追踪。视频播放仍从你选择的存储源读取。</p>
+        <p>你也可以选择兼容的第三方服务，或沿用自己配置的 TMDB 或其代理。所选服务按其隐私政策处理相应模式的查询、连接信息、文件信息、安装标识或 API 密钥。在 Apple TV 的「设置 → 刮削设置」或手机配对页切换并保存为「仅本地」，即可撤回授权并停止新的联网刮削请求。撤回授权后，先前保留的数据仍按下述期限处理，也可联系支持申请删除。</p>
       </section>
       <section>
         <h2>支持网站与邮件</h2>
@@ -43,14 +49,14 @@
       <section>
         <h2>保留期限与隐私选择</h2>
         <p>本地媒体库设置和观看状态会保留在设备上，以便下次使用。你可通过配对页面移除媒体源，也可在应用中取消收藏。卸载应用可移除设备上的应用数据。已同步到 iCloud 的数据由 Apple 账户和 iCloud 设置单独管理。</p>
-        <p>早期使用在线元数据服务的测试版本可能已向该服务发送媒体文件名或相对路径、元数据查询、随机安装标识、App 版本、平台及连接 IP 地址。该服务将获得的加盐 IP 哈希和请求活动用于提供元数据、防止滥用和运行统计。活动和请求统计滚动保留 90 天。设备记录和查询缓存没有固定自动删除期限。早期测试版本的影片演示也可能向内容托管方 Google 发送连接信息，由 Google 按其<a href="https://policies.google.com/privacy">隐私政策</a>处理。网站访问数据由 GitHub 按其隐私声明管理。支持邮件按处理请求和后续跟进所需时间保留。</p>
-        <p>如需访问、更正、删除我们持有的个人数据（包括测试版服务留下的数据），或撤回同意，请联系 <a href="mailto:skykyrens@gmail.com">skykyrens@gmail.com</a>。我们可能需要核实请求，并会告知所需资料。你选择的存储服务或 Apple iCloud 持有的数据可通过相应服务方管理。</p>
+        <p>默认刮削服务的活动和请求统计默认滚动保留 90 天。设备记录和查询缓存没有固定自动删除期限。此说明也适用于早期测试版本使用该服务时产生的记录。早期测试版本的影片演示可能向内容托管方 Google 发送连接信息，由 Google 按其<a href="https://policies.google.com/privacy">隐私政策</a>处理。网站访问数据由 GitHub 按其隐私声明管理。支持邮件按处理请求和后续跟进所需时间保留。</p>
+        <p>如需访问、更正、删除我们持有的个人数据，或撤回同意，请联系 <a href="mailto:skykyrens@gmail.com">skykyrens@gmail.com</a>。我们可能需要核实请求，并会告知所需资料。你可以通过相应服务方管理 Apple iCloud、你选择的存储服务或第三方刮削服务所持有的数据。</p>
       </section>
     </article>
 
     <article class="translation" id="english" lang="en" aria-labelledby="policy-title-en">
       <h2 class="article-title" id="policy-title-en">AlistTV Privacy Policy</h2>
-      <p class="effective">Effective 2026-12-09 · Publisher AlistTV</p>
+      <p class="effective">Effective 2026-12-10 · Publisher AlistTV</p>
       <p class="intro">This policy covers AlistTV for Apple TV and this support website.</p>
 
       <section>
@@ -63,7 +69,13 @@
       </section>
       <section>
         <h3>Storage sources and media information</h3>
-        <p>The app sends required connection information or credentials to the storage service you configure and reads folders, videos, and any accompanying NFO files and artwork from it. The storage provider handles these requests under its own policy. If you use the default authorization option for certain cloud storage drivers, such as Aliyun Drive Open or Dropbox, the driver may send an OAuth refresh token and connection information to a third-party token refresh service. The App Store release organizes the library on the device and does not send media file names, paths, searches, or viewing history to us or an online metadata service. It does not include an external demo catalog, ads, or analytics tracking.</p>
+        <p>The app sends required connection information or credentials to the storage service you configure and reads folders, videos, and any accompanying NFO files and artwork from it. The storage provider handles these requests under its own policy. If you use the default authorization option for certain cloud storage drivers, such as Aliyun Drive Open or Dropbox, the driver may send an OAuth refresh token and connection information to a third-party token refresh service.</p>
+      </section>
+      <section>
+        <h3>Online metadata</h3>
+        <p>App Store version 1.0 organizes your library on the device using file names, NFO files, and artwork. App Store version 1.1 also starts in Local Files Only mode. You can read the data-use notice, choose a service, and confirm that you want to use online metadata in Settings → Metadata Settings on Apple TV or in the phone pairing page. Online settings that a test build enabled automatically require your confirmation again. Switching online providers or changing a third-party service address also requires confirmation.</p>
+        <p>After you opt in, AlistTV looks up titles, posters, descriptions, and episode information from your chosen service. The default service at gx.alistgo.com can receive file names or relative paths within your selected library folders, metadata queries, media type, language, a random installation identifier, client version, platform, and connection IP address. It can look up titles, other matching details, or media identifiers with upstream metadata providers. It uses salted IP hashes, request activity, and device records to provide metadata, prevent abuse, and measure service usage. AlistTV does not use this data for advertising tracking. The app plays videos from your selected storage source.</p>
+        <p>You can choose a compatible third-party service or continue using a TMDB service or proxy you have configured. Your chosen provider handles queries, connection information, and any file information, installation identifier, or API key required by that mode under its own privacy policy. To withdraw consent and stop new online metadata requests, select and save Local Files Only in Settings → Metadata Settings on Apple TV or on the phone pairing page. Previously retained data remains subject to the retention periods below. You may also contact support to request deletion.</p>
       </section>
       <section>
         <h3>Support website and email</h3>
@@ -72,8 +84,8 @@
       <section>
         <h3>Retention and your privacy choices</h3>
         <p>Library settings and playback state remain on your device for future use. You can remove media sources through the pairing page and remove favorites in the app. Uninstalling the app removes its data from the device. Data already synced to iCloud is managed separately through Apple Account and iCloud settings.</p>
-        <p>Earlier test builds with online metadata could send media file names or relative paths, metadata queries, a random installation identifier, the app version, the platform, and the connection IP address to that service. The service used salted IP hashes and request activity to provide metadata, prevent abuse, and monitor operations. Activity and request statistics are retained for 90 days on a rolling basis. Device records and query caches have no fixed automatic deletion schedule. Sample playback in earlier test builds could send connection information to Google as the video host, subject to its <a href="https://policies.google.com/privacy">privacy policy</a>. GitHub manages website visit data under its Privacy Statement. Support email is retained as needed to handle and follow up on requests.</p>
-        <p>To request access, correction, or deletion of personal data we hold, including records from earlier test builds, or to withdraw consent, email <a href="mailto:skykyrens@gmail.com">skykyrens@gmail.com</a>. We may need to verify the request and will explain what information is needed. You can manage data held by Apple iCloud or your selected storage provider through those services.</p>
+        <p>The default metadata service retains activity and request statistics for a rolling 90 days by default. Device records and query caches have no fixed automatic deletion schedule. This also applies to data from earlier test builds that used the service. Sample playback in earlier test builds could send connection information to Google as the video host, subject to its <a href="https://policies.google.com/privacy">privacy policy</a>. GitHub manages website visit data under its Privacy Statement. Support email is retained as needed to handle and follow up on requests.</p>
+        <p>To request access, correction, or deletion of personal data we hold, or to withdraw consent, email <a href="mailto:skykyrens@gmail.com">skykyrens@gmail.com</a>. We may need to verify the request and will explain what information is needed. You can manage data held by Apple iCloud, your storage provider, or a third-party metadata service directly through those services.</p>
       </section>
     </article>
   </main>
